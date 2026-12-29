@@ -1,5 +1,23 @@
 {
+  "app-store": {
+    "name": "家庭 App 商店",
+    "package": "com.example.appstore",
+    "icon": "🛍️",
+    "order": 0,
+    "desc": "家裡所有的 App 都從這裡安裝和更新",
+    "label": "v1",
+    "code": 29975742,
+    "url": "https://github.com/Pentatonic/family-apps/raw/main/app-store.apk",
+    "notes": [
+      "第一版：家裡所有的 App 都在這裡安裝、更新和打開"
+    ]
+  },
   "car-park": {
+    "name": "車車樂園",
+    "package": "com.example.excavator",
+    "icon": "🚜",
+    "order": 1,
+    "desc": "工程車遊戲合集：挖土機、推土機、吊車、消防車、高鐵高架橋、斜張橋、隧道鑽掘機等，邊玩邊學數字、英文字母和五十音",
     "label": "v37",
     "code": 29972317,
     "url": "https://github.com/Pentatonic/family-apps/raw/main/car-park.apk",
@@ -12,6 +30,11 @@
     ]
   },
   "baby-finds-mom": {
+    "name": "寶寶找媽媽",
+    "package": "com.example.animalmaze",
+    "icon": "🐼",
+    "order": 2,
+    "desc": "3D 熊貓迷宮，幫熊貓寶寶找到媽媽；路上答國語、數學、英文、交通安全題，可以選一到六年級，有錯題本",
     "label": "v45",
     "code": 29975729,
     "url": "https://github.com/Pentatonic/family-apps/raw/main/baby-finds-mom.apk",
@@ -23,6 +46,11 @@
     ]
   },
   "family-tv": {
+    "name": "家庭電視",
+    "package": "com.example.newstv",
+    "icon": "📺",
+    "order": 3,
+    "desc": "YouTube 官方直播整理成電視頻道：新聞、綜藝、音樂、景點、兒童台，上下換台；頻道表可以用手機改",
     "label": "v28",
     "code": 29972334,
     "url": "https://github.com/Pentatonic/family-apps/raw/main/family-tv.apk",
