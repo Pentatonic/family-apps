@@ -1,6 +1,6 @@
 # 家庭 App（Android 電視／手機）
 
-給小朋友和全家用的三個 Android App，可以裝在 Google TV、Android 電視盒、Android 手機和平板上（iPhone、iPad 不能裝）。
+給小朋友和全家用的 Android App，可以裝在 Google TV、Android 電視盒、Android 手機和平板上（iPhone、iPad 不能裝）。
 
 ## 先裝「家庭 App 商店」，其他的都從它安裝
 
@@ -11,11 +11,13 @@
 | **家庭 App 商店** | 一個 App 裡安裝、更新、打開家裡所有的 App（就是上面說的那個）。 | [app-store.apk](https://github.com/Pentatonic/family-apps/raw/main/app-store.apk) |
 | **車車樂園** | 給小朋友玩的工程車遊戲合集：挖土機、推土機、吊車、消防車、蓋高鐵高架橋、斜張橋、挖隧道等十多種遊戲，邊玩邊學數字、英文字母和日文五十音，可以用電視遙控器或手機玩。 | [car-park.apk](https://github.com/Pentatonic/family-apps/raw/main/car-park.apk) |
 | **寶寶找媽媽** | 3D 熊貓迷宮遊戲：幫熊貓寶寶穿過迷宮找到媽媽，路上要答國語、數學、交通安全題，難度可以選一年級到六年級。 | [baby-finds-mom.apk](https://github.com/Pentatonic/family-apps/raw/main/baby-finds-mom.apk) |
+| **科學實驗室** | 科學實驗小遊戲：先猜猜看，再動手做，最後說明為什麼。化學（火山爆發、紫色高麗菜變色）、物理（沉或浮、磁鐵）、自然現象（水的循環），會一直加新的實驗。 | [science-lab.apk](https://github.com/Pentatonic/family-apps/raw/main/science-lab.apk) |
 | **家庭電視** | 把 YouTube 上的官方直播整理成像電視一樣的頻道：台灣和國外新聞、綜藝、紀錄片、景點直播和兒童頻道，用遙控器上下就能換台，手機和平板上下滑就能換台。 | [family-tv.apk](https://github.com/Pentatonic/family-apps/raw/main/family-tv.apk) |
 
 上面的連結永遠是最新版。
 
 目前的版本（2026-12-29 更新）：
+- **科學實驗室 v1**：第一版：火山爆發、紫色高麗菜變色、沉或浮、磁鐵吸什麼、水的循環
 - **家庭 App 商店 v1**：第一版，家裡所有的 App 都在這裡安裝、更新和打開
 - **車車樂園 v54**：新遊戲「超市收銀」（掃條碼、算錢、找錢）；消防車變成小小消防員；工程車遊戲和汽車工廠換成真實照片的背景；出國旅行的機場和飛機上都是真實照片；
 - **寶寶找媽媽 v49**：題目符合年級；錯題本一直留著、按年級分開，可以備份到手機；考卷上錯的圖形題（角、頂點、邊）、部首、改錯的詞語；每關問題門再多兩個；所有問題門都一定要走過、回答完才能過關；二年級常考題型（時鐘、被乘數和乘數、周界、倍、公尺和公分、錢幣、位值、年月日、分數）；數學題比較多、每關問題門多 2 到 3 個；答錯時答案重新洗牌再選；錯題本（題目一直留著，清除要家長密碼；QR code 用手機打開錯題練習卷，可以列印）；英文單字題；有新版本時 App 會提示，可以直接更新

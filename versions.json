@@ -53,5 +53,18 @@
     "notes": [
       "換台更快：正在看的這一台播放時，下一台（照上次換台的方向）已經在後面偷偷準備好，按一下就馬上出來"
     ]
+  },
+  "science-lab": {
+    "name": "科學實驗室",
+    "package": "com.example.sciencelab",
+    "icon": "🧪",
+    "order": 4,
+    "desc": "科學實驗小遊戲：先猜猜看，再動手做，最後說明為什麼。化學（火山爆發、紫色高麗菜變色）、物理（沉或浮、磁鐵）、自然現象（水的循環），會一直加新的實驗",
+    "label": "v1",
+    "code": 29979493,
+    "url": "https://github.com/Pentatonic/family-apps/raw/main/science-lab.apk",
+    "notes": [
+      "科學實驗室第一版：火山爆發、紫色高麗菜變色、沉或浮、磁鐵吸什麼、水的循環"
+    ]
   }
 }
