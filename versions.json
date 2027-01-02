@@ -33,12 +33,12 @@
     "icon": "🐼",
     "order": 2,
     "desc": "3D 熊貓迷宮，幫熊貓寶寶找到媽媽；路上答國語、數學、英文、交通安全題，可以選一到六年級，有錯題本",
-    "label": "v53",
-    "code": 29981130,
+    "label": "v54",
+    "code": 29981181,
     "url": "https://github.com/Pentatonic/family-apps/raw/main/baby-finds-mom.apk",
     "notes": [
-      "選到的按鈕每個畫面都一樣：黃色底加咖啡色框",
-      "錯題本可以同步到 Google 試算表，練習卷可以存成 PDF 拿到便利商店列印"
+      "二年級加了「季節的節」和「左思右想的左、現在的在」的題目",
+      "選到的按鈕每個畫面都一樣：黃色底加咖啡色框"
     ]
   },
   "family-tv": {
